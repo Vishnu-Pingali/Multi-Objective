@@ -1,0 +1,16 @@
+{
+  "site_package_search_strategy": "all",
+  "source_directories": [{"root": "."}],
+  "search_path": [
+    "C:/Users/vishn/AppData/Local/bz5n2kfra8p0/Lib/site-packages"
+  ],
+  "exclude_watch_subdirectories": [
+    "__pycache__",
+    ".git",
+    "gmat_workspace",
+    "results",
+    "cache"
+  ],
+  "python_version": "3.11",
+  "python_path": "C:/Users/vishn/AppData/Local/bz5n2kfra8p0/python.exe"
+}

@@ -1,0 +1,21 @@
+{
+  "pythonPath": "C:/Users/vishn/AppData/Local/bz5n2kfra8p0/python.exe",
+  "pythonVersion": "3.11",
+  "venvPath": "",
+  "include": [
+    "."
+  ],
+  "exclude": [
+    "**/__pycache__",
+    ".git"
+  ],
+  "typeCheckingMode": "basic",
+  "reportMissingModuleSource": "none",
+  "reportMissingImports": "none",
+  "reportMissingTypeStubs": "none",
+  "reportUnknownVariableType": "none",
+  "reportUnknownMemberType": "none",
+  "reportUnknownArgumentType": "none",
+  "reportAttributeAccessIssue": "none",
+  "useLibraryCodeForTypes": true
+}
